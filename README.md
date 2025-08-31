@@ -56,9 +56,12 @@ A robust bug-tracking system that empowers teams to report, track, and resolve i
 
 ## 📊 GitHub Stats
 
-![Yahyawi99's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yahyawi99&show_icons=true&theme=radical&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyawi99&layout=compact&theme=radical)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yahyawi99&theme=radical)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Yahyawi99&theme=dark)](https://git.io/streak-stats)
+
+<a href="https://github.com/Yahyawi99" align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyawi99&langs_count=10&title_color=FFA500&text_color=ffffff&icon_color=FFA500&bg_color=1A1B27&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" />
+</a>
+
 
 ## 🧑‍💼 Internship Contributions
 
