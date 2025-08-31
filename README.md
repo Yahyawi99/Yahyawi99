@@ -56,16 +56,9 @@ A robust bug-tracking system that empowers teams to report, track, and resolve i
 
 ## 📊 GitHub Stats
 
-### 🔥 Contribution Calendar
-
-![GitHub Contribution Calendar](https://ghchart.rshah.org/Yahyawi99)
-
-
-### 📈 Profile Stats
-
-![Yassine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yahyawi99&show_icons=true&theme=tokyonight&hide=issues&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyawi99&layout=compact&theme=tokyonight)
+![Yahyawi99's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yahyawi99&show_icons=true&theme=radical&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyawi99&layout=compact&theme=radical)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yahyawi99&theme=radical)
 
 ## 🧑‍💼 Internship Contributions
 
