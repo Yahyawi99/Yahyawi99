@@ -1,4 +1,4 @@
-# Hi, I’m Yassine Yahyawi 👋
+# Azul, I’m Yassine Yahyawi 👋
 
 I’m a Fullstack Developer turning ideas into reality with scalable, user-friendly web apps.
 
