@@ -49,7 +49,6 @@ A robust bug-tracking system that empowers teams to report, track, and resolve i
 
 - 📧 Email: [yassinyahyawi26@gmail.com](mailto:yassinyahyawi26@gmail.com)  
 - 🌐 Portfolio: [yassin-yahyawi.vercel.app](https://yassin-yahyawi.vercel.app/)  
-- 💼 LinkedIn: [linkedin.com/in/yassin-yahyawi-90556321a](https://www.linkedin.com/in/yassin-yahyawi-90556321a/)  
 - 🧑‍💻 GitHub: [github.com/Yahyawi99](https://github.com/Yahyawi99)  
 
 ---
