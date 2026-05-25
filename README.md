@@ -1,6 +1,6 @@
 # Azul, I’m Yassine Yahyawi 👋
 
-I’m a Fullstack Developer turning ideas into reality with scalable, user-friendly web apps.
+Turning ideas into reality with scalable, user-friendly apps.
 
 ---
 
