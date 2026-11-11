@@ -1,55 +1,61 @@
-# Azul, I’m Yassine Yahyawi 👋
+# Azul, I'm Yassine Yahyawi 👋
 
-Turning ideas into reality with scalable, user-friendly apps.
+Master's student in Big Data & IoT at ENSAM Casablanca, passionate about building scalable applications, data engineering, distributed systems, and AI.
 
 ---
 
 ## 🧰 Skills & Technologies
 
-| Frontend                    | Backend                  | Tools & Testing            |
-|-----------------------------|--------------------------|----------------------------|
-| React · Redux · Context API | Node.js · Express.js     | Git · GitHub               |
-| Next.js · TypeScript        | MongoDB · Mongoose       | Postman · VS Code          |
-| HTML5 · CSS3 · Sass         | Java                     | Jest · React Testing Library |
-| JavaScript (ES6+)           | REST · GraphQL           |                            |
+| Programming Languages | Frontend & Backend | Data Engineering & Tools |
+|-----------------------|--------------------|--------------------------|
+| Python · Java · SQL   | React · Next.js    | Hadoop · HDFS · HBase    |
+| JavaScript · TypeScript | Node.js · Express.js · Spring Boot | Kafka · Spark · Flume |
+| HTML5 · CSS3 · Tailwind CSS | REST APIs | Docker · AWS |
+|                      | PostgreSQL · MongoDB · Supabase | Git · GitHub · Prisma · Drizzle ORM |
 
 ---
 
 ## 📂 Featured Project
 
-### 🔧 BugTracker
+### 🔍 Falcon Eye – OSINT & Conflict Intelligence Platform
 
-A robust bug-tracking system that empowers teams to report, track, and resolve issues seamlessly.
+A Big Data platform for collecting, processing, storing, and visualizing conflict-related events across the MENA region.
 
-- Authentication & role-based access control  
-- Real-time notifications and in-app chat  
-- File and screenshot attachments  
-- Responsive design with an intuitive UI  
+- Processed over 400,000 conflict events from the ACLED dataset.
+- Used Hadoop HDFS and HBase for distributed data storage.
+- Designed optimized HBase row keys for efficient data retrieval.
+- Developed REST APIs using Spring Boot and JWT authentication.
+- Built an interactive React dashboard with geographic data visualization.
+- Containerized infrastructure using Docker and deployed on AWS EC2.
 
-🔗 [View on GitHub](https://github.com/Yahyawi99/BugTracker)
+🔗 [View on GitHub](https://github.com/Yahyawi99/falcon-eye)
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Continuously sharpening my skills in
 
-- Docker & Kubernetes (DevOps fundamentals)  
-- AWS basics and CI/CD workflows  
-- Spring Boot for enterprise Java  
+- Apache Kafka and distributed messaging systems.
+- Apache Spark and PySpark for large-scale data processing.
+- Docker and containerization.
+- AWS and Cloud Engineering.
+- Data pipelines and ETL workflows.
+- Machine Learning and LLM fine-tuning.
 
 ---
 
 ## 🎓 Education
 
-- Bachelor of Science in Computer Science, 2021–2025  
-- Master’s in Computer Science (upcoming, 2025–2027)  
+- Master's Degree in Big Data & IoT, ENSAM Casablanca, 2025–2027
+- Bachelor's Degree in Fundamental Mathematics and Computer Science, [UNIVERSITY NAME], 2021–2025
 
 ---
 
 ## 📫 Get in Touch
 
-- 📧 Email: [yassinyahyawi26@gmail.com](mailto:yassinyahyawi26@gmail.com)  
-- 🌐 Portfolio: [yassin-yahyawi.vercel.app](https://yassin-yahyawi.vercel.app/)  
-- 🧑‍💻 GitHub: [github.com/Yahyawi99](https://github.com/Yahyawi99)  
+- 📧 Email: yassinyahyawi26@gmail.com
+- 🌐 Portfolio: [yassin-yahyawi.vercel.app](https://yassin-yahyawi.vercel.app/)
+- 🧑‍💻 GitHub: [github.com/Yahyawi99](https://github.com/Yahyawi99)
+- 💼 LinkedIn: [linkedin.com/in/yassine-yahyawi](https://www.linkedin.com/in/yassine-yahyawi/)
 
 ---
 
@@ -61,19 +67,17 @@ A robust bug-tracking system that empowers teams to report, track, and resolve i
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyawi99&langs_count=10&title_color=FFA500&text_color=ffffff&icon_color=FFA500&bg_color=1A1B27&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" />
 </a>
 
-
 ## 🧑‍💼 Internship Contributions
 
-During my internship, I worked on production-level codebases and collaborated with engineering teams to deliver real value. Although the repositories are private, here’s a snapshot of my impact:
+During my internship at **FeverTokens (April 2025 – September 2025)**, I worked on production-level applications and collaborated with an engineering team remotely.
 
-- ✅ **Multiple pull requests** successfully merged into internal repositories  
-- 🛠️ Contributed to backend features, bug fixes, and performance improvements  
-- 🤝 Participated in code reviews, agile sprints, and team stand-ups  
-- 🔐 Work was completed under NDA in private repositories
+- ✅ Developed and maintained backend features using Next.js and TypeScript.
+- 🛠️ Designed PostgreSQL database schemas, relationships, and migrations using Drizzle ORM.
+- 🔐 Implemented authentication and role-based access control using Better Auth.
+- 🔄 Developed REST APIs and server-side validation.
+- 📦 Worked with Supabase, pnpm, and monorepo architecture.
+- 🤝 Participated in daily 15-minute meetings, code reviews, and agile development activities in English.
 
-> These contributions reflect my ability to work in real-world environments, write maintainable code, and collaborate effectively with professional teams.
+> These contributions reflect my experience working with production codebases, building maintainable software, and collaborating within an engineering team.
 
 ---
-
-
-
