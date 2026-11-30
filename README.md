@@ -1,4 +1,4 @@
-# Azul, I'm Yassine Yahyawi 👋
+# Hello and welcome, I'm Yassine Yahyawi 👋
 
 Master's student in Big Data & IoT at ENSAM Casablanca, passionate about building scalable applications, data engineering, distributed systems, and AI.
 
