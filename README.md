@@ -1,52 +1,89 @@
 # Hello and welcome, I'm Yassine Yahyawi 👋
 
-Master's student in Big Data & IoT at ENSAM Casablanca, passionate about building scalable applications, data engineering, distributed systems, and AI.
+Final-year Master's student in **Big Data & IoT** at **ENSAM Casablanca**, currently seeking a **PFE Internship in Data Engineering and AI**. Experienced in building end-to-end data pipelines (ETL/ELT, Kafka, Spark Structured Streaming, Data Lakes), applied Machine & Deep Learning (TensorFlow/Keras, LLMs), data modeling (SQL, PostgreSQL, HDFS/HBase), and cloud deployment (Docker, AWS EC2, CI/CD).
 
 ---
 
 ## 🧰 Skills & Technologies
 
-| Programming Languages | Frontend & Backend | Data Engineering & Tools |
-|-----------------------|--------------------|--------------------------|
-| Python · Java · SQL   | React · Next.js    | Hadoop · HDFS · HBase    |
-| JavaScript · TypeScript | Node.js · Express.js · Spring Boot | Kafka · Spark · Flume |
-| HTML5 · CSS3 · Tailwind CSS | REST APIs | Docker · AWS |
-|                      | PostgreSQL · MongoDB · Supabase | Git · GitHub · Prisma · Drizzle ORM |
+| Category | Technologies |
+|---|---|
+| **Data Engineering & Big Data** | Python · SQL · Pandas · Apache Kafka · Spark Structured Streaming · Hadoop (HDFS) · HBase · Data Lake · ETL/ELT · Data Quality |
+| **AI & Data Science** | Machine & Deep Learning (TensorFlow/Keras) · LLMs · VLMs · Prompt Engineering · Generative AI |
+| **Databases & Modeling** | PostgreSQL · MySQL · MongoDB · Supabase · Prisma ORM · Drizzle ORM · Schema Modeling · Migrations |
+| **Cloud, DevOps & Tools** | AWS (EC2) · Docker · Docker Compose · GitHub Actions (CI/CD) · Git · GitHub |
+| **Backend, Web & Visualization** | Java · Spring Boot (JWT) · Node.js · Express.js · REST APIs · TypeScript · JavaScript · Next.js · React · Better Auth · Power BI · Streamlit |
 
 ---
 
-## 📂 Featured Project
+## 📂 Featured Projects
+
+### 🧠 AI Solution for Adaptive Learning *(In Progress)*
+Currently building an AI-powered adaptive learning platform that personalizes learning paths, content, and feedback based on individual learner progress and performance.
+
+---
+
+### 📡 Livestream Audience Anomaly Detection
+*Python · Apache Kafka · Spark Structured Streaming · Pandas · NumPy · TensorFlow/Keras · Streamlit · Backblaze B2 · Docker*
+
+A real-time Big Data and Deep Learning pipeline for detecting viewbot activity and anomalous audience behavior on livestreams.
+
+- **Ingestion (ETL/ELT):** Collects up to 1,000 livestreams per minute via the Twitch Helix API (up to 1.4M snapshots/day), timestamped and published to Apache Kafka.
+- **Data Lake & Streaming:** Built a Bronze-layer Data Lake on S3-compatible object storage (RustFS, Backblaze B2) archiving raw data as Gzip-compressed JSONL, processed via Spark Structured Streaming in Docker.
+- **Data Quality & ML:** Cleaned and structured time-series data with Pandas and NumPy to train an LSTM Autoencoder (TensorFlow/Keras) for anomaly detection.
+- **Monitoring:** Built a Streamlit dashboard to visualize live streams and track detected audience anomalies.
+
+🔗 [View on GitHub](https://github.com/Yahyawi99/Livestream-Viewbot-Detection)
+
+---
 
 ### 🔍 Falcon Eye – OSINT & Conflict Intelligence Platform
+*Hadoop (HDFS) · HBase · Spring Boot · MySQL · React · Docker · AWS EC2*
 
 A Big Data platform for collecting, processing, storing, and visualizing conflict-related events across the MENA region.
 
-- Processed over 400,000 conflict events from the ACLED dataset.
-- Used Hadoop HDFS and HBase for distributed data storage.
-- Designed optimized HBase row keys for efficient data retrieval.
-- Developed REST APIs using Spring Boot and JWT authentication.
-- Built an interactive React dashboard with geographic data visualization.
-- Containerized infrastructure using Docker and deployed on AWS EC2.
+- **Distributed Storage:** Cleaned, structured, and imported 400,000+ ACLED conflict events into HDFS/HBase via `ImportTsv`, with interactive geographic visualization.
+- **NoSQL Modeling:** Designed HBase row keys for country-prefix scans without full table scans, powering on-demand aggregations (country totals, yearly trends, event types).
+- **API & Cloud Deployment:** Built a JWT-secured Spring Boot REST API, MySQL database, and React dashboard; containerized with Docker and deployed on AWS EC2.
 
 🔗 [View on GitHub](https://github.com/Yahyawi99/falcon-eye)
 
 ---
 
-## 🌱 Continuously sharpening my skills in
+## 🧑‍💼 Experience
 
-- Apache Kafka and distributed messaging systems.
-- Apache Spark and PySpark for large-scale data processing.
-- Docker and containerization.
-- AWS and Cloud Engineering.
-- Data pipelines and ETL workflows.
-- Machine Learning and LLM fine-tuning.
+### Full-Stack Developer Intern — FeverTokens (Web3)
+*April 2025 – September 2025 · Remote (English-speaking Agile team)*
+
+- **Data Modeling:** Designed and evolved relational schemas (entities, relationships, migrations) using PostgreSQL, Supabase, and Drizzle ORM.
+- **Backend & Security:** Built production features with Next.js and TypeScript, including REST APIs, server-side validation, and role-based access control via Better Auth.
+- **Architecture & Collaboration:** Contributed within a `pnpm` monorepo with shared packages; owned features end-to-end and participated in daily standups and code reviews in English.
 
 ---
 
-## 🎓 Education
+## 📚 Currently Reading
 
-- Master's Degree in Big Data & IoT, ENSAM Casablanca, 2025–2027
-- Bachelor's Degree in Fundamental Mathematics and Computer Science, [UNIVERSITY NAME], 2021–2025
+<table>
+  <tr>
+    <td width="130" align="center">
+      <img src="https://covers.openlibrary.org/b/isbn/9781449373320-M.jpg" alt="Designing Data-Intensive Applications by Martin Kleppmann" width="110" />
+    </td>
+    <td>
+      <strong>Designing Data-Intensive Applications</strong><br />
+      <em>by Martin Kleppmann</em><br /><br />
+      Deepening my understanding of the fundamental principles behind reliable, scalable, and maintainable data systems—from storage engines and replication to partitioning, stream processing, and distributed consensus.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Education & Certifications
+
+- **Master's Degree in Big Data & IoT** — ENSAM Casablanca *(Sept. 2025 – Present)*
+- **Bachelor's Degree in Mathematics & Computer Science (SMI)** — Université Hassan II, Casablanca *(Sept. 2021 – July 2025)*
+- **Certification:** AWS Certified Cloud Practitioner
+- **Languages:** Arabic · English · French
 
 ---
 
@@ -55,7 +92,7 @@ A Big Data platform for collecting, processing, storing, and visualizing conflic
 - 📧 Email: yassinyahyawi26@gmail.com
 - 🌐 Portfolio: [yassin-yahyawi.vercel.app](https://yassin-yahyawi.vercel.app/)
 - 🧑‍💻 GitHub: [github.com/Yahyawi99](https://github.com/Yahyawi99)
-- 💼 LinkedIn: [linkedin.com/in/yassine-yahyawi](https://www.linkedin.com/in/yassine-yahyawi/)
+- 💼 LinkedIn: [linkedin.com/in/yassine-yahyawi-90556321a](https://www.linkedin.com/in/yassine-yahyawi-90556321a/)
 
 ---
 
@@ -66,18 +103,3 @@ A Big Data platform for collecting, processing, storing, and visualizing conflic
 <a href="https://github.com/Yahyawi99" align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyawi99&langs_count=10&title_color=FFA500&text_color=ffffff&icon_color=FFA500&bg_color=1A1B27&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" />
 </a>
-
-## 🧑‍💼 Internship Contributions
-
-During my internship at **FeverTokens (April 2025 – September 2025)**, I worked on production-level applications and collaborated with an engineering team remotely.
-
-- ✅ Developed and maintained backend features using Next.js and TypeScript.
-- 🛠️ Designed PostgreSQL database schemas, relationships, and migrations using Drizzle ORM.
-- 🔐 Implemented authentication and role-based access control using Better Auth.
-- 🔄 Developed REST APIs and server-side validation.
-- 📦 Worked with Supabase, pnpm, and monorepo architecture.
-- 🤝 Participated in daily 15-minute meetings, code reviews, and agile development activities in English.
-
-> These contributions reflect my experience working with production codebases, building maintainable software, and collaborating within an engineering team.
-
----
