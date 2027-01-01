@@ -1,6 +1,6 @@
-# Hey, I'm Yassine Yahyawi 👋 | Data Engineering & AI
+# Hey, I'm Yassine Yahyawi 👋 | Data & AI
 
-Final-year Master's student in **Big Data & IoT** at **ENSAM Casablanca**, currently seeking a **PFE Internship in Data Engineering and AI**. Experienced in building end-to-end data pipelines (ETL/ELT, Kafka, Spark Structured Streaming, Data Lakes), applied Machine & Deep Learning (TensorFlow/Keras, LLMs), data modeling (SQL, PostgreSQL, HDFS/HBase), and cloud deployment (Docker, AWS EC2, CI/CD).
+Final-year Master's student in **Big Data & IoT** at **ENSAM Casablanca**. Experienced in building end-to-end data pipelines (ETL/ELT, Kafka, Spark Structured Streaming, Data Lakes), applied Machine & Deep Learning (TensorFlow/Keras, LLMs), data modeling (SQL, PostgreSQL, HDFS/HBase), and cloud deployment (Docker, AWS EC2, CI/CD).
 
 ---
 
